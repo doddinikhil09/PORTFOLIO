@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="D.Nikhil - B.Tech CSM Student, AI and Web Development Enthusiast.">
+  <title>D Nikhil | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <nav class="navbar container">
+    <a href="#home" class="logo">Nikhil<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li><li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li><li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li><li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-button">Let's Talk</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="container hero-container">
+    <div class="hero-content">
+      <p class="intro-text">HELLO, I'M</p>
+      <h1>D.Nikhil<br><span class="gradient-text">CSM Student</span></h1>
+      <h2>Aspiring AI &amp; Web Developer</h2>
+      <p class="hero-description">Passionate about Artificial Intelligence, Machine Learning, and Web Development. I enjoy building innovative solutions that solve real-world problems.</p>
+      <div class="hero-buttons"><a href="#projects" class="btn btn-primary">Explore My Work</a><a href="#contact" class="btn btn-outline">Contact Me</a></div>
+      <div class="social-links">
+        <a href="https://github.com/doddinikhil09" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/dnikhil-7a8893391/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="mailto:dnikhil9496@gmail.com">Email ↗</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="image-glow"></div>
+      <img src="NIKHIL.jpeg" alt="D Nikhil profile photo" class="profile-image" onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';">
+      <div class="photo-fallback" id="photoFallback">DN</div>
+      <div class="floating-card"><span class="status-dot"></span>Open to Learning &amp; Opportunities</div>
+    </div>
+  </div>
+</section>
+
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="section-heading"><p class="section-subtitle">GET TO KNOW ME</p><h2>About <span class="gradient-text">Me</span></h2></div>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Building ideas into <span class="gradient-text">reality.</span></h3>
+        <p>I'm D.Nikhil, a B.Tech student specializing in Computer Science and Engineering with a focus on Artificial Intelligence and Machine Learning.</p>
+        <p>I have a strong interest in Python, Machine Learning, and Web Technologies. I enjoy exploring new technologies and developing projects that combine creativity with practical problem-solving.</p>
+        <p>My goal is to continuously improve my technical skills and contribute to meaningful technology projects.</p>
+        <a href="#contact" class="text-link">Get in Touch →</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><h3>01</h3><p>AI HackSprint Merit Award</p></div>
+        <div class="stat-card"><h3>02</h3><p>Academic Projects</p></div>
+        <div class="stat-card"><h3>8.63</h3><p>Current CGPA</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section skills-section" id="skills">
+  <div class="container">
+    <div class="section-heading"><p class="section-subtitle">WHAT I WORK WITH</p><h2>My <span class="gradient-text">Skills</span></h2><p class="section-description">Technologies and abilities I am learning and developing.</p></div>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="skill-icon">PY</div><h3>Python</h3><p>Advanced</p></div>
+      <div class="skill-card"><div class="skill-icon">HT</div><h3>HTML</h3><p>Web Development</p></div>
+      <div class="skill-card"><div class="skill-icon">CS</div><h3>CSS</h3><p>Web Development</p></div>
+      <div class="skill-card"><div class="skill-icon">JV</div><h3>Java</h3><p>Basics</p></div>
+      <div class="skill-card"><div class="skill-icon">ML</div><h3>Machine Learning</h3><p>Using Python</p></div>
+      <div class="skill-card"><div class="skill-icon">AI</div><h3>Artificial Intelligence</h3><p>Learning &amp; Exploring</p></div>
+    </div>
+    <div class="other-skills"><h3>Other Skills</h3><div class="skill-tags"><span>Public Speaking</span><span>Problem Solving</span><span>Communication</span><span>Exploring New Technologies</span><span>Team Collaboration</span></div></div>
+  </div>
+</section>
+
+<section class="section projects-section" id="projects">
+  <div class="container">
+    <div class="section-heading"><p class="section-subtitle">MY RECENT WORK</p><h2>Featured <span class="gradient-text">Projects</span></h2><p class="section-description">Some of the projects I have worked on.</p></div>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-number">01</div><div class="project-icon">🏗️</div><h3>BuildPlan AI</h3>
+        <p class="project-type">AI-Powered Building Planning Platform</p>
+        <p class="project-description">An intelligent building planning platform designed to simplify construction planning through AI-powered floor plan generation, room recommendations, space optimization, and preliminary cost estimation.</p>
+        <ul class="project-features"><li>AI Floor Plan Generation</li><li>Smart Room Recommendations</li><li>Construction Cost Estimation</li><li>Conversational AI Assistant</li></ul>
+        <div class="project-tags"><span>Python</span><span>AI</span><span>Machine Learning</span></div>
+        <div class="project-footer"><span>AI HackSprint 1.0</span><span class="project-status">Completed</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-number">02</div><div class="project-icon">💻</div><h3>Code Tracker</h3>
+        <p class="project-type">Web-Based Coding Activity Tracker</p>
+        <p class="project-description">A web-based platform designed to help faculty monitor and track students' coding performance, review coding progress, and simplify academic performance monitoring.</p>
+        <ul class="project-features"><li>Student Coding Activity Tracking</li><li>Faculty Monitoring Interface</li><li>Coding Progress Evaluation</li><li>Academic Performance Monitoring</li></ul>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>Python</span></div>
+        <div class="project-footer"><span>Web Development</span><span class="project-status">Completed</span></div>
+      </article>
+    </div>
+    <p class="github-note">Visit my GitHub profile for more coding work. <a href="https://github.com/doddinikhil09" target="_blank" rel="noopener noreferrer">View GitHub →</a></p>
+  </div>
+</section>
+
+<section class="section education-section" id="education">
+  <div class="container">
+    <div class="section-heading"><p class="section-subtitle">MY BACKGROUND</p><h2>Education &amp; <span class="gradient-text">Achievements</span></h2></div>
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-card"><span class="timeline-date">2025 - 2029</span><h3>B.Tech - Computer Science and Engineering</h3><h4>Nadimpalli Satyanarayana Raju Institute of Technology</h4><p>Specialization: Computer Science and Machine Learning (CSM)</p><p class="highlight-text">CGPA: 8.63</p><p>Visakhapatnam, India</p></div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-card"><span class="timeline-date">2023 - 2025</span><h3>Intermediate - MPC</h3><h4>Sree Navodaya Junior College</h4><p class="highlight-text">Percentage: 90.2%</p><p>Visakhapatnam, India</p></div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-card"><span class="timeline-date">2023</span><h3>Secondary School Education</h3><h4>St. Ann's E.M High School</h4><p class="highlight-text">Percentage: 84.33%</p></div></div>
+    </div>
+    <div class="achievement-box"><div class="achievement-icon">🏆</div><div><p class="section-subtitle">RECOGNITION</p><h3>Merit Award - 1st Place</h3><p>AI HackSprint 1.0</p></div></div>
+    <div class="certifications"><h3>Certifications</h3><div class="certification-grid">
+      <div class="certification-card"><span>01</span><h4>Machine Learning Using Python</h4><p>Simplilearn</p></div>
+      <div class="certification-card"><span>02</span><h4>Artificial Intelligence</h4><p>Simplilearn</p></div>
+      <div class="certification-card"><span>03</span><h4>Generative AI Essentials</h4><p>CodeCraft</p></div>
+      <div class="certification-card"><span>04</span><h4>Working with API</h4><p>CodeCraft</p></div>
+      <div class="certification-card"><span>05</span><h4>Digital Edge 101</h4><p>FutureSkills Prime - NASSCOM</p></div>
+      <div class="certification-card"><span>06</span><h4>Communication Skills</h4><p>TCS iON</p></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-heading"><p class="section-subtitle">LET'S CONNECT</p><h2>Get In <span class="gradient-text">Touch</span></h2><p class="section-description">Have an opportunity, project idea, or just want to connect? Feel free to reach out!</p></div>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Let's work together!</h3><p>I'm always interested in learning new things, collaborating on projects, and connecting with people who share an interest in technology.</p>
+        <a href="mailto:dnikhil9496@gmail.com" class="contact-item"><span class="contact-icon">✉</span><div><small>Email</small><strong>dnikhil9496@gmail.com</strong></div></a>
+        <a href="https://www.linkedin.com/in/dnikhil-7a8893391/" target="_blank" rel="noopener noreferrer" class="contact-item"><span class="contact-icon">in</span><div><small>LinkedIn</small><strong>Connect with me</strong></div></a>
+        <a href="https://github.com/doddinikhil09" target="_blank" rel="noopener noreferrer" class="contact-item"><span class="contact-icon">GH</span><div><small>GitHub</small><strong>doddinikhil09</strong></div></a>
+      </div>
+      <div class="contact-form-wrapper">
+        <h3>Send Me a Message</h3>
+        <form id="contactForm">
+          <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" placeholder="Enter your name" required></div>
+          <div class="form-group"><label for="email">Your Email</label><input type="email" id="email" placeholder="Enter your email" required></div>
+          <div class="form-group"><label for="message">Your Message</label><textarea id="message" rows="5" placeholder="Write your message..." required></textarea></div>
+          <button type="submit" class="btn btn-primary submit-btn">Send Message →</button>
+        </form>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container footer-container"><a href="#home" class="logo">Nikhil<span>.</span></a><p>Designed &amp; Developed by D Nikhil</p><p>© <span id="currentYear"></span> All Rights Reserved.</p></div></footer>
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>
